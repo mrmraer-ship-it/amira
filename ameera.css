@@ -1,0 +1,51 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: burlywood;
+}
+
+p {
+    color: #bea61d;
+}
+
+.menu{background-color: #bea61d;
+
+}
+.menu ul{
+    text-align: center;
+    padding-top: 0px;
+}
+.menu li {
+    overflow: auto;
+    display:inline-block;
+}
+.menu li a:hover{
+    background-color: antiquewhite;
+}
+
+
+.menu{
+    background-color: bisque;
+}
+
+
+.photo {
+    background-color: rgb(243, 226, 202);
+}
+.photo img{
+    border-style: double;
+    border-color: antiquewhite;
+}
+.footer {
+    background-color: rgb(204, 154, 88);
+}
+.footer{
+    text-align: center;
+    padding-top: 0px;
+}
+.footer li {
+    overflow: auto;
+    display: inline-block;
+}
+.footer li a:hover{
+    background-color: #bea61d;
+}
